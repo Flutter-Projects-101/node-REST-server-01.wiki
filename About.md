@@ -1,2 +1,2 @@
 About page 
-[More info](Contact me)
+[More info](Contact)
